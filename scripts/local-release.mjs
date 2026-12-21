@@ -6,10 +6,10 @@ import { isAbsolute, join, relative, resolve } from "node:path";
 import { spawnSync } from "node:child_process";
 
 const packages = [
-	{ directory: "packages/ai", name: "@earendil-works/pi-ai" },
-	{ directory: "packages/tui", name: "@earendil-works/pi-tui" },
-	{ directory: "packages/agent", name: "@earendil-works/pi-agent-core" },
-	{ directory: "packages/coding-agent", name: "@earendil-works/pi-coding-agent" },
+	{ directory: "packages/ai", name: "@bytecode/pi-ai" },
+	{ directory: "packages/tui", name: "@bytecode/pi-tui" },
+	{ directory: "packages/agent", name: "@bytecode/pi-agent-core" },
+	{ directory: "packages/coding-agent", name: "@bytecode/pi-coding-agent" },
 ];
 
 function printUsage() {

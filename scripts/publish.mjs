@@ -5,10 +5,10 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const packages = [
-	{ directory: "packages/ai", name: "@earendil-works/pi-ai" },
-	{ directory: "packages/agent", name: "@earendil-works/pi-agent-core" },
-	{ directory: "packages/tui", name: "@earendil-works/pi-tui" },
-	{ directory: "packages/coding-agent", name: "@earendil-works/pi-coding-agent" },
+	{ directory: "packages/ai", name: "@bytecode/pi-ai" },
+	{ directory: "packages/agent", name: "@bytecode/pi-agent-core" },
+	{ directory: "packages/tui", name: "@bytecode/pi-tui" },
+	{ directory: "packages/coding-agent", name: "@bytecode/pi-coding-agent" },
 ];
 
 const dryRun = process.argv.includes("--dry-run");
